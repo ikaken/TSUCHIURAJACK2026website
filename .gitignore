@@ -1,0 +1,16 @@
+# 元データ・ドキュメント類
+docs/
+
+# OS・エディタ系
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# エディタ設定
+.vscode/
+.idea/
+
+# Windsurf plans
+.windsurf/
